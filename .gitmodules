@@ -1,0 +1,3 @@
+[submodule "upstream/static"]
+	path = upstream/static
+	url = https://github.com/bahrimard/Company-Profile-Static-Website.git
